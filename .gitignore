@@ -1,0 +1,18 @@
+# Executables
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# Python temp files
+*.py
+__pycache__/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
